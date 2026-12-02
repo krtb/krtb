@@ -1,8 +1,11 @@
-# Kurt Bauer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Kurt Bauer, Senior Customer Engineer (Forward Deployed)" width="560">
+</picture>
 
-Customer engineer in Brooklyn, New York. I work with enterprise customers on machine learning products.
+Senior customer engineer (forward deployed) in Brooklyn, New York. I work with enterprise customers on machine learning products.
 
-I write the SQL and Python behind customer churn models, and I check those models against actual outcomes. Before that I spent four and a half years building production integrations in JavaScript.
+I direct and review the SQL and Python behind customer churn models, and I check those models against actual outcomes. Before that I spent four and a half years building production integrations in JavaScript.
 
 ## Links
 
