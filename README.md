@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Kurt Bauer, Senior Customer Engineer (Forward Deployed)" width="560">
+  <img src="assets/banner-light.svg" alt="Kurt Bauer, Senior Customer Engineer (Forward Deployed)" width="592">
 </picture>
 
 I work with enterprise customers on machine learning products, from Brooklyn, New York.
