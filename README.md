@@ -3,43 +3,30 @@
   <img src="assets/banner-light.svg" alt="Kurt Bauer, Senior Customer Engineer" width="592">
 </picture>
 
-I work with enterprise customers to deploy machine learning products, integrate business systems and investigate failures across data pipelines, APIs and application interfaces.
+I work with enterprise customers on machine learning products at Pendo. I spend much of my time looking at the data behind customer churn models and comparing predictions with what actually happened.
 
-My background spans software engineering, technical support, professional services and customer engineering. I've built JavaScript integrations, worked with REST APIs and directed and reviewed SQL and Python workflows supporting predictive models.
+Before that, I spent four and a half years in professional services building integrations in JavaScript and working with third-party APIs.
 
-I'm particularly interested in one question.
-
-**When a system says it's done, how do we know the right thing actually happened?**
-
-## Engineering interests
-
-- **AI evaluation and reliability** — independently verifying agent actions and measuring failure modes.
-- **Data engineering** — validating transformations, identity mappings and business rules.
-- **Enterprise integrations** — designing around third-party APIs, asynchronous operations and partial failures.
-- **Developer tooling** — building reproducible, vendor-neutral engineering workflows.
+My personal projects focus on Python, software testing and AI evaluation.
 
 ## Projects
 
-### WriteProof · In design
+### WriteProof, in design
 
-An experiment in independently verifying AI agent actions against actual system state.
+Say an AI agent requests a replacement shipment and the request times out. Did it send a package? What happens if it tries again?
 
-If a replacement shipment request times out, did the agent ship nothing, ship once or accidentally ship twice?
+I'm designing a way to check what actually happened against the agent's account of it.
 
-### [Second Reader](https://github.com/krtb/second-reader) · Early development
+### [Second Reader](https://github.com/krtb/second-reader), early development
 
-A checklist-driven AI code review experiment exploring which issues a reviewer catches and how often it raises false alarms.
+I'm experimenting with giving an AI code reviewer a checklist and measuring what it catches and how often it raises a false alarm.
 
 ### [Portfolio](https://github.com/krtb/portfolio)
 
-My personal engineering portfolio, built with Next.js, TypeScript and Tailwind CSS.
+The code behind my [personal site](https://kurtbauer.org), built with Next.js, TypeScript and Tailwind CSS.
 
-## Technologies
+## Elsewhere
 
-Python · JavaScript · TypeScript · SQL · REST APIs · Git · Snowflake
-
-## Connect
-
-[Portfolio](https://kurtbauer.org) · [LinkedIn](https://www.linkedin.com/in/kurt-bauer/)
+[LinkedIn](https://www.linkedin.com/in/kurt-bauer/)
 
 Brooklyn, New York
