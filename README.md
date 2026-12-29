@@ -2,13 +2,17 @@
 
 `Senior Customer Engineer` · `Brooklyn, NY`
 
-I work on machine learning products at Pendo, where I compare churn predictions with actual renewals and investigate why they differ.
+I work with customers on [Pendo Predict](https://www.pendo.io/product/pendo-predict/). Customer success teams use its risk scores to decide who to contact before renewal. I check how customers define churn, test for data leakage and compare predictions with actual renewals.
 
-Before joining the Predict team, I spent four and a half years building JavaScript integrations and working with third-party APIs.
+I built a repository for our customer engineering team around Python query generators written by two colleagues. I added YAML model specifications, a SQL catalog generator and tests that compare generated output with saved examples.
 
-I'm particularly interested in how we verify that AI systems accomplish what they claim.
+Before joining Predict, I spent four and a half years in professional services. I built JavaScript integrations, contributed to the Vue.js interface of our migration tool and added API routes to its Node.js and Express server.
 
-## Selected projects
+I also developed the delivery roadmap for [Pendo Data Sync](https://kurtbauer.org/projects/data-sync). I helped data engineers handle late events without counting the same activity twice in their warehouses.
+
+[Portfolio](https://kurtbauer.org) · [Résumé](https://kurtbauer.org/resume) · [LinkedIn](https://www.linkedin.com/in/kurt-bauer)
+
+## Selected Projects
 
 ### [Agent Outcome Harness](https://github.com/krtb/agent-outcome-harness)
 
@@ -16,26 +20,20 @@ I'm particularly interested in how we verify that AI systems accomplish what the
 
 **When can an AI agent safely confirm a replacement shipment?**
 
-I built an evaluation harness that checks agent decisions against independent business records. It simulates timeouts, retries and duplicate shipments.
+I designed a harness that checks an agent’s claims against simulated order and carrier records. I replayed nine scenarios using recorded actions from one local Qwen run.
 
-Across nine paired scenarios using recorded actions from one local Qwen run, adding a final verification step reduced false completion claims from one to zero.
+In one case, the carrier accepted a second shipment after the first check. A final read caught the duplicate before the agent could confirm success. In another, the final read timed out, so the harness withheld confirmation even though the shipment was correct.
 
 [Run the demo](https://github.com/krtb/agent-outcome-harness#run-the-demo) · [Evaluation scorecard](https://github.com/krtb/agent-outcome-harness/blob/main/SCORECARD.md) · [Source code](https://github.com/krtb/agent-outcome-harness)
 
----
+### [Personal Portfolio](https://kurtbauer.org)
 
-### [Second Reader](https://github.com/krtb/second-reader)
+`React` `Next.js` `TypeScript` `Tailwind CSS`
 
-`AI code review` `Early development`
+The résumé uses short contact labels on phones and full URLs in print. I added keyboard focus styles so readers can see which project they’re about to open.
 
-I'm testing whether giving an AI code reviewer a written checklist helps it catch more defects and how often it raises false alarms.
+[Source code](https://github.com/krtb/portfolio)
 
----
+## In Progress
 
-### [Personal portfolio](https://kurtbauer.org)
-
-`Next.js` `TypeScript` `Tailwind CSS`
-
-A collection of my engineering projects, enterprise integration work and professional experience.
-
-[Visit portfolio](https://kurtbauer.org) · [Source code](https://github.com/krtb/portfolio)
+[Second Reader](https://github.com/krtb/second-reader) currently makes a Claude API call and reports token usage and estimated cost. Next I’ll test whether a checklist helps a code reviewer catch defects and how often it raises false alarms.
