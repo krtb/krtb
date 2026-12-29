@@ -22,11 +22,15 @@ Across nine paired scenarios using recorded actions from one local Qwen run, add
 
 [Run the demo](https://github.com/krtb/agent-outcome-harness#run-the-demo) · [Evaluation scorecard](https://github.com/krtb/agent-outcome-harness/blob/main/SCORECARD.md) · [Source code](https://github.com/krtb/agent-outcome-harness)
 
+---
+
 ### [Second Reader](https://github.com/krtb/second-reader)
 
 `AI code review` `Early development`
 
 I'm testing whether giving an AI code reviewer a written checklist helps it catch more defects and how often it raises false alarms.
+
+---
 
 ### [Personal portfolio](https://kurtbauer.org)
 
