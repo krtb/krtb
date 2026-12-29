@@ -1,15 +1,37 @@
-I compare churn predictions with actual renewals and investigate why they differ. AI tools draft much of the SQL and Python behind the models. I direct the work, review the code and run it.
+# Kurt Bauer
+
+`Senior Customer Engineer` · `Brooklyn, NY`
+
+I work on machine learning products at Pendo, where I compare churn predictions with actual renewals and investigate why they differ.
 
 Before joining the Predict team, I spent four and a half years building JavaScript integrations and working with third-party APIs.
 
-### WriteProof, in design
+I'm particularly interested in how we verify that AI systems accomplish what they claim.
 
-If a shipment request times out, an AI agent might try again and send a second package. I'm designing a way to compare what the agent reports with what actually happened.
+## Selected projects
 
-### [Second Reader](https://github.com/krtb/second-reader), early development
+### [Agent Outcome Harness](https://github.com/krtb/agent-outcome-harness)
 
-I'm building a test for AI code reviews. I want to see which problems a reviewer catches with a checklist and how often it raises false alarms.
+`Python` `SQLite` `AI evaluation`
 
-### [Portfolio](https://github.com/krtb/portfolio)
+**When can an AI agent safely confirm a replacement shipment?**
 
-I built [my site](https://kurtbauer.org) with Next.js, TypeScript and Tailwind CSS.
+I built an evaluation harness that checks agent decisions against independent business records. It simulates timeouts, retries and duplicate shipments.
+
+Across nine paired scenarios using recorded actions from one local Qwen run, adding a final verification step reduced false completion claims from one to zero.
+
+[Run the demo](https://github.com/krtb/agent-outcome-harness#run-the-demo) · [Evaluation scorecard](https://github.com/krtb/agent-outcome-harness/blob/main/SCORECARD.md) · [Source code](https://github.com/krtb/agent-outcome-harness)
+
+### [Second Reader](https://github.com/krtb/second-reader)
+
+`AI code review` `Early development`
+
+I'm testing whether giving an AI code reviewer a written checklist helps it catch more defects and how often it raises false alarms.
+
+### [Personal portfolio](https://kurtbauer.org)
+
+`Next.js` `TypeScript` `Tailwind CSS`
+
+A collection of my engineering projects, enterprise integration work and professional experience.
+
+[Visit portfolio](https://kurtbauer.org) · [Source code](https://github.com/krtb/portfolio)
