@@ -6,7 +6,9 @@ I work with customers on [Pendo Predict](https://www.pendo.io/product/pendo-pred
 
 I built a repository for our customer engineering team around Python query generators written by two colleagues. I added YAML model specifications, a SQL catalog generator and tests that compare generated output with saved examples.
 
-Before joining Predict, I spent four and a half years in professional services. I built JavaScript integrations, contributed to the Vue.js interface of our migration tool and added API routes to its Node.js and Express server.
+Before Predict, I spent four and a half years in professional services. I worked on the Vue.js interface of our migration tool and added API routes to its Node.js and Express server.
+
+I wrote JavaScript for [support chat integrations](https://kurtbauer.org/projects/salesforce-embedded-chat) that kept the help panel out of the way when a conversation reopened after a refresh. For [Salesforce Knowledge](https://kurtbauer.org/projects/salesforce-knowledge), I traced four missing article suggestions to a row limit. The fifth page was missing from the spreadsheet itself.
 
 I also developed the delivery roadmap for [Pendo Data Sync](https://kurtbauer.org/projects/data-sync). I helped data engineers handle late events without counting the same activity twice in their warehouses.
 
