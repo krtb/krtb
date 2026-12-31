@@ -12,7 +12,7 @@ I wrote JavaScript for [support chat integrations](https://kurtbauer.org/project
 
 I also developed the delivery roadmap for [Pendo Data Sync](https://kurtbauer.org/projects/data-sync). I helped data engineers handle late events without counting the same activity twice in their warehouses.
 
-[Portfolio](https://kurtbauer.org) · [Résumé](https://kurtbauer.org/resume) · [LinkedIn](https://www.linkedin.com/in/kurt-bauer)
+[Portfolio](https://kurtbauer.org) · [Resume](https://kurtbauer.org/resume) · [LinkedIn](https://www.linkedin.com/in/kurt-bauer)
 
 ## Selected Projects
 
@@ -32,7 +32,7 @@ In one case, the carrier accepted a second shipment after the first check. A fin
 
 `React` `Next.js` `TypeScript` `Tailwind CSS`
 
-The résumé uses short contact labels on phones and full URLs in print. I added keyboard focus styles so readers can see which project they’re about to open.
+The resume uses short contact labels on phones and full URLs in print. I added keyboard focus styles so readers can see which project they’re about to open.
 
 [Source code](https://github.com/krtb/portfolio)
 
