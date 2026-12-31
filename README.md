@@ -2,6 +2,8 @@
 
 `Senior Customer Engineer` · `Brooklyn, NY`
 
+[🇺🇸 English](https://kurtbauer.org/en) · [🇵🇪 Español (Perú)](https://kurtbauer.org/es) · [🇩🇪 Deutsch](https://kurtbauer.org/de)
+
 I work with customers on [Pendo Predict](https://www.pendo.io/product/pendo-predict/). Customer success teams use its risk scores to decide who to contact before renewal. I check how customers define churn, test for data leakage and compare predictions with actual renewals.
 
 I built a repository for our customer engineering team around Python query generators written by two colleagues. I added YAML model specifications, a SQL catalog generator and tests that compare generated output with saved examples.
