@@ -1,43 +1,28 @@
 # Kurt Bauer
 
-`Senior Customer Engineer` · `Brooklyn, NY`
+**Senior Customer Engineer at Pendo** · Brooklyn, NY
 
-[🇺🇸 English](https://kurtbauer.org/en) · [🇵🇪 Español (Perú)](https://kurtbauer.org/es) · [🇩🇪 Deutsch](https://kurtbauer.org/de)
-
-I work with customers on [Pendo Predict](https://www.pendo.io/product/pendo-predict/). Customer success teams use its risk scores to decide who to contact before renewal. I check how customers define churn, test for data leakage and compare predictions with actual renewals.
-
-I built a repository for our customer engineering team around Python query generators written by two colleagues. I added YAML model specifications, a SQL catalog generator and tests that compare generated output with saved examples.
-
-Before Predict, I spent four and a half years in professional services. I worked on the Vue.js interface of our migration tool and added API routes to its Node.js and Express server.
-
-I wrote JavaScript for [support chat integrations](https://kurtbauer.org/projects/salesforce-embedded-chat) that kept the help panel out of the way when a conversation reopened after a refresh. For [Salesforce Knowledge](https://kurtbauer.org/projects/salesforce-knowledge), I traced four missing article suggestions to a row limit. The fifth page was missing from the spreadsheet itself.
-
-I also developed the delivery roadmap for [Pendo Data Sync](https://kurtbauer.org/projects/data-sync). I helped data engineers handle late events without counting the same activity twice in their warehouses.
+[🇺🇸 English](https://kurtbauer.org/en) · [🇵🇪 Español](https://kurtbauer.org/es) · [🇩🇪 Deutsch](https://kurtbauer.org/de)
 
 [Portfolio](https://kurtbauer.org) · [Resume](https://kurtbauer.org/resume) · [LinkedIn](https://www.linkedin.com/in/kurt-bauer)
 
-## Selected Projects
+I help customers evaluate churn predictions. I check how they define churn, test for data leakage and compare risk scores with actual renewals.
 
-### [Agent Outcome Harness](https://github.com/krtb/agent-outcome-harness)
+For [Pendo Predict](https://kurtbauer.org/projects/predict-model-delivery), I built a SQL catalog generator and added regression tests for Python query generators written by two colleagues.
 
-`Python` `SQLite` `AI evaluation`
+## [Agent Outcome Harness](https://github.com/krtb/agent-outcome-harness)
 
-**When can an AI agent safely confirm a replacement shipment?**
+**A customer asks for one replacement. When can an AI agent safely confirm it?**
 
-I designed a harness that checks an agent’s claims against simulated order and carrier records. I replayed nine scenarios using recorded actions from one local Qwen run.
+I designed a Python and SQLite harness to replay nine simulated scenarios using recorded actions from one local Qwen run.
 
-In one case, the carrier accepted a second shipment after the first check. A final read caught the duplicate before the agent could confirm success. In another, the final read timed out, so the harness withheld confirmation even though the shipment was correct.
+In one case, the carrier accepted a second shipment after the first check. Checking again just before the reply caught the duplicate. Across the nine cases, false confirmations fell from one to zero.
 
-[Run the demo](https://github.com/krtb/agent-outcome-harness#run-the-demo) · [Evaluation scorecard](https://github.com/krtb/agent-outcome-harness/blob/main/SCORECARD.md) · [Source code](https://github.com/krtb/agent-outcome-harness)
+[Run the demo](https://github.com/krtb/agent-outcome-harness#run-the-demo) · [See the scorecard](https://github.com/krtb/agent-outcome-harness/blob/main/SCORECARD.md)
 
-### [Personal Portfolio](https://kurtbauer.org)
+## More work
 
-`React` `Next.js` `TypeScript` `Tailwind CSS`
-
-The resume uses short contact labels on phones and full URLs in print. I added keyboard focus styles so readers can see which project they’re about to open.
-
-[Source code](https://github.com/krtb/portfolio)
-
-## In Progress
-
-[Second Reader](https://github.com/krtb/second-reader) currently makes a Claude API call and reports token usage and estimated cost. Next I’ll test whether a checklist helps a code reviewer catch defects and how often it raises false alarms.
+- [Data Sync](https://kurtbauer.org/projects/data-sync) · I helped engineers load late events without counting them twice.
+- [Support chat](https://kurtbauer.org/projects/salesforce-embedded-chat) · I kept the help panel from covering a conversation that reopened after a refresh.
+- [Salesforce Knowledge](https://kurtbauer.org/projects/salesforce-knowledge) · I traced four missing article suggestions to a row limit. The fifth page was missing from the spreadsheet.
+- [Second Reader](https://github.com/krtb/second-reader) · My first script reports Claude API token usage and estimated cost. Next I’ll test how a review checklist affects missed defects and false alarms.
