@@ -2,6 +2,8 @@
 
 `Senior Customer Engineer` · `Brooklyn, NY`
 
+[🇺🇸 English](https://kurtbauer.org/en) · [🇵🇪 Español (Perú)](https://kurtbauer.org/es) · [🇩🇪 Deutsch](https://kurtbauer.org/de)
+
 I work with customers on [Pendo Predict](https://www.pendo.io/product/pendo-predict/). Customer success teams use its risk scores to decide who to contact before renewal. I check how customers define churn, test for data leakage and compare predictions with actual renewals.
 
 I built a repository for our customer engineering team around Python query generators written by two colleagues. I added YAML model specifications, a SQL catalog generator and tests that compare generated output with saved examples.
@@ -12,7 +14,7 @@ I wrote JavaScript for [support chat integrations](https://kurtbauer.org/project
 
 I also developed the delivery roadmap for [Pendo Data Sync](https://kurtbauer.org/projects/data-sync). I helped data engineers handle late events without counting the same activity twice in their warehouses.
 
-[Portfolio](https://kurtbauer.org) · [Résumé](https://kurtbauer.org/resume) · [LinkedIn](https://www.linkedin.com/in/kurt-bauer)
+[Portfolio](https://kurtbauer.org) · [Resume](https://kurtbauer.org/resume) · [LinkedIn](https://www.linkedin.com/in/kurt-bauer)
 
 ## Selected Projects
 
@@ -32,7 +34,7 @@ In one case, the carrier accepted a second shipment after the first check. A fin
 
 `React` `Next.js` `TypeScript` `Tailwind CSS`
 
-The résumé uses short contact labels on phones and full URLs in print. I added keyboard focus styles so readers can see which project they’re about to open.
+The resume uses short contact labels on phones and full URLs in print. I added keyboard focus styles so readers can see which project they’re about to open.
 
 [Source code](https://github.com/krtb/portfolio)
 
