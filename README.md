@@ -22,9 +22,16 @@ In one case, the carrier accepted a second shipment between the first check and 
 
 [See the shipment diagram](https://kurtbauer.org/projects#agent-outcome-harness) · [Run the demo locally](https://github.com/krtb/agent-outcome-harness#run-the-demo) · [Read the scorecard](https://github.com/krtb/agent-outcome-harness/blob/main/SCORECARD.md)
 
+## [Report Integrity Toolkit](https://github.com/krtb/report-integrity-toolkit)
+
+**Two reports show 1,200 active users. Do they include the same people?**
+
+In Cohort Diff, swapping one user keeps the total unchanged. Comparing IDs reveals who appears on only one list. The toolkit also checks six SQL changes and traces scores from calculation to display across nine fictional accounts.
+
+[Run Cohort Diff](https://github.com/krtb/report-integrity-toolkit#cohort-diff) · [Trace a score](https://github.com/krtb/report-integrity-toolkit#why-does-a-score-look-old)
+
 ## More work
 
 - [Data Sync](https://kurtbauer.org/projects/data-sync) · A click from Tuesday arrives on Thursday. [Load the same export twice](https://kurtbauer.org/demos/data-sync.html) and check the totals.
 - [Support chat](https://kurtbauer.org/projects/salesforce-embedded-chat) · [Send a sample message](https://kurtbauer.org/demos/chat.html), then refresh the page. Can you pick up where you left off?
 - [Knowledge base integration](https://kurtbauer.org/projects/salesforce-knowledge) · [Search for “manifest”](https://kurtbauer.org/demos/knowledge.html), follow a related article and see what happens when you go back.
-- [Second Reader](https://github.com/krtb/second-reader) · Will a checklist help an AI code reviewer catch more bugs? So far, my script estimates the cost of a single call to Claude.
